@@ -1,0 +1,10 @@
+# Compiled executables and object files
+*.exe
+*.o
+*.out
+
+# Build output
+/build/
+
+# Logs
+*.log
